@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Anh Tu (TuNa-eTech)
 
-<!--
-**TuNa-eTech/TuNa-eTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌟 About Me
+- 📱 Mobile developer specializing in building robust, user-friendly apps.
+- 🚀 Passionate about exploring new technologies and integrating AI/ML into mobile solutions.
+- 🎯 Goal: to craft impactful mobile experiences while continuously expanding my full-stack and AI knowledge.
 
-Here are some ideas to get you started:
+## 🛠️ Skills & Tools
+- **Mobile Development:** Flutter, React Native, Kotlin, Swift
+- **Programming Languages:** Dart, JavaScript, TypeScript, Python, C++
+- **Backend & APIs:** Node.js, Express, Firebase, RESTful API, GraphQL
+- **Databases:** MySQL, PostgreSQL, MongoDB
+- **Others:** Git/GitHub, Docker, Linux, CI/CD pipelines
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+- 🔹 **Cross-platform Mobile App:** Built with Flutter, supporting Android and iOS with seamless performance.
+- 🔹 **AI-powered Mobile Assistant:** Integrated ML models for smart recommendations and automation.
+- 🔹 **Task Management App:** Mobile-first design for productivity and project tracking.
+
+## 📫 Contact
+- GitHub: [TuNa-eTech](https://github.com/TuNa-eTech)
+- Email: tuna.etech@example.com
+- LinkedIn: [Anh Tu](https://linkedin.com/in/tuna-etech)
+
+---
+
+✨ *Thanks for visiting! Let’s build innovative mobile experiences together.*
