@@ -19,8 +19,8 @@
 
 ## 📫 Contact
 - GitHub: [TuNa-eTech](https://github.com/TuNa-eTech)
-- Email: tuna.etech@example.com
-- LinkedIn: [Anh Tu](https://linkedin.com/in/tuna-etech)
+- Email: anhtu.it.se@gmail.com
+- LinkedIn: [Anh Tu](https://www.linkedin.com/in/anh-tu-nguyen-799425211/)
 
 ---
 
